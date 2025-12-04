@@ -1,0 +1,25 @@
+# Virtual environments
+venv/
+env/
+.env/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# IDE
+.vscode/
+.idea/
+
+# Data files
+*.wav
+train/
+val/
+test/
+
+# OS
+.DS_Store
+Thumbs.db
